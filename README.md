@@ -4,6 +4,10 @@
 **Document Type:** Supplementary License Addendum and Usage Terms  
 **Scope:** Software, code, and future released datasets expressly licensed under `mitnc-legal1.0`
 
+Provision 5 of the OSD (No Discrimination Against Persons or Groups) stipulates that a license agreement must not "discriminate against" any individual or group.
+This license forbids Anthropic, PBC and related entities from using it, with certain conditions satisfied.
+Thus, this is a source-available license. A repository bound by this license shall not be treated as open source.
+
 ## 1. Purpose and Background
 
 This addendum supplements the terms of the MITNC-1.0 license in response to usage restrictions introduced by Anthropic that limit pretraining research and related activities involving open language models, as documented in Anthropic's published policy notice ([Expanding Safeguards for AI Research](https://www.anthropic.com/news/expanding-safeguards-ai-research)).
